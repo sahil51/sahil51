@@ -1,0 +1,13 @@
+INSTALLATION
+1. Extract this ZIP.
+2. Open your public GitHub profile repository: https://github.com/sahil51/sahil51
+3. Replace the root README.md with the supplied README.md.
+4. Upload the assets folder at the repository root (keep all filenames unchanged).
+5. Commit the changes and check your profile at https://github.com/sahil51.
+
+Optional: clone the repository, copy README.md and assets/ into the local repository, then run:
+  git add README.md assets/
+  git commit -m "Redesign developer profile"
+  git push
+
+The graphical assets are local PNG/GIF files; no third-party animation service is required. GitHub supports links and expandable details, not arbitrary JavaScript or custom CSS in README. The profile uses GitHub's actual contribution graph instead of fabricated statistics. Project descriptions can be edited in README.md. The separate preview image is an asset-layout mockup, not a screenshot of GitHub rendering. LinkedIn and portfolio links were omitted because their URLs were not verified.
